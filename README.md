@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository was archived on 21 December 2026. Xyra is no longer maintained.
+> **Hugo 0.167.0** was the last version verified to work with Xyra.
+
 # Xyra
 
 A minimal Hugo theme with light/dark mode support.
